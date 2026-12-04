@@ -1,1 +1,1 @@
-IndieTheater is your go-to source for news, creators, and events in the indie animation community. Join us in celebrating unique stories and creative visions from talented independent animators.
+IndieTheater is a work-in-progress wiki and viewing site for everything Indie Animation! 
